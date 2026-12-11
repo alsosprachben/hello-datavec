@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Hello, DataVec</title></head>
+<body>
+  <h1>Hello, DataVec</h1>
+  <p>The API says: <span id="api">…</span></p>
+  <script>
+    fetch("/api/hello").then((r) => r.json()).then((j) => {
+      document.getElementById("api").textContent = JSON.stringify(j);
+    });
+  </script>
+</body>
+</html>

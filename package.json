@@ -1,0 +1,7 @@
+{
+  "name": "hello-datavec",
+  "private": true,
+  "scripts": {
+    "build": "rm -rf dist && cp -r public dist"
+  }
+}
